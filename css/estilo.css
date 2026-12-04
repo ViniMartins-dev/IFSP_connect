@@ -1,27 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
 
-
-/* ==========================================================================
-   SUMÁRIO
-   1. Variáveis (:root)
-   2. Base (reset, body, títulos, texto, links)
-   3. Estrutura da página (iframes, main, rodapé, botão "voltar ao topo")
-   4. Página do Projeto Integrador
-   5. Cards (.card e cards de notícias/eventos/contato)
-   6. Professores
-   7. Tabelas (Cursos)
-   8. Formulário (Cadastro)
-   9. Multimídia
-   ========================================================================== */
-
-
-/* ==========================================================================
-   1. VARIÁVEIS
-   Para mudar uma cor ou fonte do site, altere só aqui.
-   ========================================================================== */
-
 :root {
-    /* Cores principais */
     --cor-principal: #0b6b3a;
     --cor-principal-escuro: #084c2a;
     --cor-destaque: #d5e2d9;
@@ -30,7 +9,6 @@
     --cor-fundo-card: #f4f7f5;
     --cor-escura: #343231;
 
-    /* Apoio */
     --cor-pilula: #dcefe3;
     --cor-campo-foco: #e8f5e9;
     --cor-erro: #b42318;
@@ -42,19 +20,12 @@
     --cor-botao-cinza: #e5e7eb;
     --cor-botao-cinza-hover: #d1d5db;
 
-    /* Fontes */
     --fonte-texto: 'Inter', sans-serif;
     --fonte-titulo: 'Poppins', sans-serif;
 
-    /* Tamanhos fixos dos iframes de header e footer */
     --altura-header: 166px;
     --altura-footer: 100px;
 }
-
-
-/* ==========================================================================
-   2. BASE
-   ========================================================================== */
 
 * {
     box-sizing: border-box;
@@ -70,7 +41,6 @@ body {
     line-height: 1.7;
 }
 
-/* Títulos */
 h1,
 h2,
 h3,
@@ -110,7 +80,6 @@ h6 {
     font-size: 0.95rem;
 }
 
-/* Texto e links */
 p {
     line-height: 1.8;
     margin: 0 0 1em;
@@ -133,12 +102,6 @@ a:hover {
     font-weight: 700;
 }
 
-
-/* ==========================================================================
-   3. ESTRUTURA DA PÁGINA
-   ========================================================================== */
-
-/* Iframes de header e footer */
 iframe {
     display: block;
     width: 100%;
@@ -153,14 +116,12 @@ iframe {
     height: var(--altura-footer);
 }
 
-/* Conteúdo central */
 main {
     max-width: 1100px;
     width: 90%;
     margin: 30px auto;
 }
 
-/* Rodapé */
 footer {
     background-color: var(--cor-escura);
     color: var(--cor-branco);
@@ -173,7 +134,6 @@ footer p {
     margin: 0;
 }
 
-/* Botão "Voltar ao topo" */
 #btn_topo {
     background-color: var(--cor-principal-escuro);
     padding: 10px;
@@ -183,13 +143,6 @@ footer p {
     right: 50px;
     bottom: 50px;
 }
-
-
-/* ==========================================================================
-   4. PÁGINA DO PROJETO INTEGRADOR
-   O body vira uma coluna com a altura da janela: header e footer mantêm
-   a altura fixa e o iframe do projeto (flex: 1) ocupa todo o resto.
-   ========================================================================== */
 
 .pagina-projeto {
     display: flex;
@@ -208,12 +161,6 @@ footer p {
     min-height: 0;
 }
 
-
-/* ==========================================================================
-   5. CARDS
-   ========================================================================== */
-
-/* Card simples (Home, Sobre) */
 .card {
     padding: 10px 16px;
     width: fit-content;
@@ -242,7 +189,6 @@ footer p {
     padding: 8px 10px;
 }
 
-/* Grade de cards (Home, Eventos, Contato) */
 .noticias {
     margin-top: 40px;
     margin-bottom: 40px;
@@ -291,7 +237,6 @@ footer p {
     font-weight: 700;
 }
 
-/* Imagem dentro do card (Eventos) */
 .noticia-card img {
     display: block;
     width: 100%;
@@ -300,7 +245,6 @@ footer p {
     border-radius: 8px;
 }
 
-/* Etiqueta ("pílula") de categoria */
 .noticia-categoria {
     display: inline-block;
     margin-bottom: 10px;
@@ -311,12 +255,6 @@ footer p {
     font-size: 0.8rem;
     font-weight: 600;
 }
-
-
-/* ==========================================================================
-   6. PROFESSORES
-   Variação do .noticia-card: precisa vir DEPOIS dele para sobrescrevê-lo.
-   ========================================================================== */
 
 .professor-card {
     flex: 1 1 220px;
@@ -331,11 +269,6 @@ footer p {
 .professor-card a {
     margin-top: 0;
 }
-
-
-/* ==========================================================================
-   7. TABELAS (Cursos)
-   ========================================================================== */
 
 table {
     font-family: var(--fonte-titulo);
@@ -366,12 +299,6 @@ table tbody+tbody {
     border-top: 2px solid var(--cor-borda-tabela);
 }
 
-
-/* ==========================================================================
-   8. FORMULÁRIO (Cadastro)
-   ========================================================================== */
-
-/* Grupos e rótulos */
 label {
     display: block;
 }
@@ -385,7 +312,6 @@ label {
     display: block;
 }
 
-/* Campos de texto (só a linha de baixo) */
 form input[type="text"],
 form input[type="email"],
 form input[type="password"],
@@ -400,7 +326,6 @@ form textarea {
     background: transparent;
 }
 
-/* Área de texto: caixa completa (vem depois para sobrescrever a regra acima) */
 form textarea {
     display: block;
     min-height: 120px;
@@ -424,7 +349,6 @@ form input[type="password"]:focus {
     outline: none;
 }
 
-/* Listas suspensas */
 form select {
     appearance: none;
     width: 100%;
@@ -437,13 +361,11 @@ form select {
     cursor: pointer;
 }
 
-/* Radios e checkboxes lado a lado */
 .opcoes label {
     display: inline-block;
     margin: 6px 20px 6px 0;
 }
 
-/* Botões */
 form input[type="submit"],
 form input[type="reset"] {
     margin-top: 15px;
@@ -473,14 +395,21 @@ form input[type="reset"]:hover {
     background-color: var(--cor-botao-cinza-hover);
 }
 
-
-/* ==========================================================================
-   9. MULTIMÍDIA
-   ========================================================================== */
-
 video,
-audio {
+audio,
+iframe.video-youtube,
+iframe.audio-spotify {
     display: block;
     width: 100%;
     margin-bottom: 20px;
+}
+
+iframe.video-youtube {
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+iframe.audio-spotify {
+    height: 152px;
+    border-radius: 12px;
 }
